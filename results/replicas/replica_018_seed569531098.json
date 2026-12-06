@@ -1,0 +1,1704 @@
+{
+  "semilla": 569531098,
+  "segundos_totales": 9.07,
+  "datos": {
+    "red": "alarm",
+    "n_muestras": 5000,
+    "n_nodos": 37,
+    "n_aristas_verdaderas": 46,
+    "tratamiento": "CO",
+    "resultado": "BP"
+  },
+  "ag": {
+    "mejor_bic": 60676.24,
+    "generaciones": 60,
+    "evaluaciones_score": 31609,
+    "historia_mejor": [
+      60234.68,
+      60276.4,
+      60309.2,
+      60309.2,
+      60402.61,
+      60402.61,
+      60442.65,
+      60443.1,
+      60513.69,
+      60522.0,
+      60522.0,
+      60522.51,
+      60528.22,
+      60562.84,
+      60567.64,
+      60575.75,
+      60579.81,
+      60579.81,
+      60590.78,
+      60603.27,
+      60613.66,
+      60613.66,
+      60613.66,
+      60623.27,
+      60623.27,
+      60623.27,
+      60623.27,
+      60623.27,
+      60623.27,
+      60623.27,
+      60623.27,
+      60636.71,
+      60636.71,
+      60636.71,
+      60636.71,
+      60636.71,
+      60636.71,
+      60636.71,
+      60636.71,
+      60636.71,
+      60636.71,
+      60636.74,
+      60636.74,
+      60636.74,
+      60636.74,
+      60648.64,
+      60648.64,
+      60657.38,
+      60665.02,
+      60665.02,
+      60668.21,
+      60668.21,
+      60675.07,
+      60675.07,
+      60675.07,
+      60675.07,
+      60675.56,
+      60675.56,
+      60675.56,
+      60676.24
+    ],
+    "historia_media": [
+      59670.23,
+      59946.4,
+      60030.83,
+      60153.64,
+      60204.54,
+      60212.22,
+      60273.19,
+      60336.04,
+      60368.9,
+      60370.72,
+      60409.75,
+      60415.62,
+      60458.96,
+      60488.86,
+      60503.54,
+      60510.09,
+      60520.66,
+      60543.96,
+      60535.49,
+      60573.23,
+      60578.53,
+      60579.29,
+      60587.74,
+      60598.02,
+      60598.2,
+      60601.72,
+      60582.14,
+      60597.67,
+      60604.67,
+      60606.69,
+      60576.93,
+      60574.95,
+      60608.1,
+      60599.15,
+      60599.93,
+      60623.9,
+      60620.33,
+      60620.45,
+      60604.06,
+      60625.08,
+      60601.74,
+      60621.72,
+      60614.92,
+      60623.75,
+      60615.05,
+      60598.57,
+      60612.36,
+      60616.95,
+      60622.18,
+      60637.2,
+      60643.38,
+      60649.59,
+      60654.5,
+      60653.43,
+      60656.05,
+      60653.6,
+      60643.38,
+      60667.87,
+      60640.08,
+      60642.84
+    ]
+  },
+  "metodos": {
+    "AG": {
+      "estructura": {
+        "aristas_verdaderas": 46,
+        "aristas_estimadas": 65,
+        "TP": 34,
+        "FP": 31,
+        "FN": 12,
+        "invertidas": 4,
+        "SHD": 39,
+        "precision_dirigida": 0.5231,
+        "recall_dirigido": 0.7391,
+        "f1_dirigido": 0.6126,
+        "precision_esqueleto": 0.5846,
+        "recall_esqueleto": 0.8261,
+        "f1_esqueleto": 0.6847
+      },
+      "conjunto_ajuste": {
+        "ajuste_verdadero": [
+          "HR",
+          "STROKEVOLUME"
+        ],
+        "ajuste_estimado": [
+          "HR",
+          "HYPOVOLEMIA",
+          "LVFAILURE",
+          "STROKEVOLUME"
+        ],
+        "confusores_recuperados": [
+          "HR",
+          "STROKEVOLUME"
+        ],
+        "confusores_omitidos": [],
+        "variables_extra": [
+          "HYPOVOLEMIA",
+          "LVFAILURE"
+        ],
+        "cobertura_confusores": 1.0,
+        "descendientes_incluidos": [],
+        "contamina_descendientes": false
+      },
+      "estimacion": {
+        "ATE": 0.5233,
+        "SE": 0.0297,
+        "IC95_inf": 0.4651,
+        "IC95_sup": 0.5814,
+        "n": 5000,
+        "conjunto_ajuste": [
+          "HR",
+          "HYPOVOLEMIA",
+          "LVFAILURE",
+          "STROKEVOLUME"
+        ]
+      },
+      "segundos": 1.8
+    },
+    "Hill-Climbing": {
+      "estructura": {
+        "aristas_verdaderas": 46,
+        "aristas_estimadas": 70,
+        "TP": 20,
+        "FP": 50,
+        "FN": 26,
+        "invertidas": 19,
+        "SHD": 57,
+        "precision_dirigida": 0.2857,
+        "recall_dirigido": 0.4348,
+        "f1_dirigido": 0.3448,
+        "precision_esqueleto": 0.5571,
+        "recall_esqueleto": 0.8478,
+        "f1_esqueleto": 0.6724
+      },
+      "conjunto_ajuste": {
+        "ajuste_verdadero": [
+          "HR",
+          "STROKEVOLUME"
+        ],
+        "ajuste_estimado": [
+          "HR"
+        ],
+        "confusores_recuperados": [
+          "HR"
+        ],
+        "confusores_omitidos": [
+          "STROKEVOLUME"
+        ],
+        "variables_extra": [],
+        "cobertura_confusores": 0.5,
+        "descendientes_incluidos": [],
+        "contamina_descendientes": false
+      },
+      "estimacion": {
+        "ATE": 0.4738,
+        "SE": 0.0129,
+        "IC95_inf": 0.4485,
+        "IC95_sup": 0.4992,
+        "n": 5000,
+        "conjunto_ajuste": [
+          "HR"
+        ]
+      },
+      "segundos": 0.6
+    },
+    "PC": {
+      "estructura": {
+        "aristas_verdaderas": 46,
+        "aristas_estimadas": 56,
+        "TP": 26,
+        "FP": 30,
+        "FN": 20,
+        "invertidas": 12,
+        "SHD": 38,
+        "precision_dirigida": 0.4643,
+        "recall_dirigido": 0.5652,
+        "f1_dirigido": 0.5098,
+        "precision_esqueleto": 0.6786,
+        "recall_esqueleto": 0.8261,
+        "f1_esqueleto": 0.7451
+      },
+      "conjunto_ajuste": {
+        "ajuste_verdadero": [
+          "HR",
+          "STROKEVOLUME"
+        ],
+        "ajuste_estimado": [
+          "HR",
+          "STROKEVOLUME"
+        ],
+        "confusores_recuperados": [
+          "HR",
+          "STROKEVOLUME"
+        ],
+        "confusores_omitidos": [],
+        "variables_extra": [],
+        "cobertura_confusores": 1.0,
+        "descendientes_incluidos": [],
+        "contamina_descendientes": false
+      },
+      "estimacion": {
+        "ATE": 0.5272,
+        "SE": 0.0294,
+        "IC95_inf": 0.4696,
+        "IC95_sup": 0.5847,
+        "n": 5000,
+        "conjunto_ajuste": [
+          "HR",
+          "STROKEVOLUME"
+        ]
+      },
+      "segundos": 0.27
+    },
+    "Búsqueda aleatoria": {
+      "estructura": {
+        "aristas_verdaderas": 46,
+        "aristas_estimadas": 77,
+        "TP": 21,
+        "FP": 56,
+        "FN": 25,
+        "invertidas": 16,
+        "SHD": 65,
+        "precision_dirigida": 0.2727,
+        "recall_dirigido": 0.4565,
+        "f1_dirigido": 0.3415,
+        "precision_esqueleto": 0.4805,
+        "recall_esqueleto": 0.8043,
+        "f1_esqueleto": 0.6016
+      },
+      "conjunto_ajuste": {
+        "ajuste_verdadero": [
+          "HR",
+          "STROKEVOLUME"
+        ],
+        "ajuste_estimado": [
+          "HR",
+          "HYPOVOLEMIA",
+          "LVFAILURE"
+        ],
+        "confusores_recuperados": [
+          "HR"
+        ],
+        "confusores_omitidos": [
+          "STROKEVOLUME"
+        ],
+        "variables_extra": [
+          "HYPOVOLEMIA",
+          "LVFAILURE"
+        ],
+        "cobertura_confusores": 0.5,
+        "descendientes_incluidos": [],
+        "contamina_descendientes": false
+      },
+      "estimacion": {
+        "ATE": 0.4764,
+        "SE": 0.0168,
+        "IC95_inf": 0.4435,
+        "IC95_sup": 0.5093,
+        "n": 5000,
+        "conjunto_ajuste": [
+          "HR",
+          "HYPOVOLEMIA",
+          "LVFAILURE"
+        ]
+      },
+      "segundos": 2.57
+    }
+  },
+  "referencias": {
+    "ATE_dag_verdadero": {
+      "ATE": 0.5272,
+      "SE": 0.0294,
+      "IC95_inf": 0.4696,
+      "IC95_sup": 0.5847,
+      "n": 5000,
+      "conjunto_ajuste": [
+        "HR",
+        "STROKEVOLUME"
+      ]
+    },
+    "ATE_sin_ajuste": {
+      "ATE": 0.4082,
+      "SE": 0.0128,
+      "IC95_inf": 0.3831,
+      "IC95_sup": 0.4334,
+      "n": 5000,
+      "conjunto_ajuste": []
+    },
+    "sesgo_AG_vs_oraculo": -0.0039,
+    "sesgo_sin_ajuste_vs_oraculo": -0.1189
+  },
+  "robustez": {
+    "efecto_base": 0.5233,
+    "causa_comun_aleatoria": 0.5078,
+    "tratamiento_placebo": 0.0011,
+    "submuestra_80": 0.5066,
+    "desvio_relativo_causa_comun": 0.0297,
+    "desvio_relativo_submuestra": 0.0319,
+    "aprueba_causa_comun": true,
+    "aprueba_placebo": true,
+    "aprueba_submuestra": true
+  },
+  "sensibilidad_pc": {
+    "cpdag": {
+      "aristas_no_orientadas_cpdag": 3,
+      "extension_consistente": true,
+      "ciclos_corregidos": 0,
+      "aristas_dirigidas_cpdag": 53
+    },
+    "desempate_inverso": {
+      "estructura": {
+        "aristas_verdaderas": 46,
+        "aristas_estimadas": 56,
+        "TP": 25,
+        "FP": 31,
+        "FN": 21,
+        "invertidas": 13,
+        "SHD": 39,
+        "precision_dirigida": 0.4464,
+        "recall_dirigido": 0.5435,
+        "f1_dirigido": 0.4902,
+        "precision_esqueleto": 0.6786,
+        "recall_esqueleto": 0.8261,
+        "f1_esqueleto": 0.7451
+      },
+      "conjunto_ajuste": {
+        "ajuste_verdadero": [
+          "HR",
+          "STROKEVOLUME"
+        ],
+        "ajuste_estimado": [
+          "HR",
+          "STROKEVOLUME"
+        ],
+        "confusores_recuperados": [
+          "HR",
+          "STROKEVOLUME"
+        ],
+        "confusores_omitidos": [],
+        "variables_extra": [],
+        "cobertura_confusores": 1.0,
+        "descendientes_incluidos": [],
+        "contamina_descendientes": false
+      },
+      "estimacion": {
+        "ATE": 0.5272,
+        "SE": 0.0294,
+        "IC95_inf": 0.4696,
+        "IC95_sup": 0.5847,
+        "n": 5000,
+        "conjunto_ajuste": [
+          "HR",
+          "STROKEVOLUME"
+        ]
+      }
+    }
+  },
+  "_dags": {
+    "AG": [
+      [
+        "CATECHOL",
+        "HR"
+      ],
+      [
+        "CATECHOL",
+        "HRBP"
+      ],
+      [
+        "CO",
+        "BP"
+      ],
+      [
+        "DISCONNECT",
+        "MINVOL"
+      ],
+      [
+        "DISCONNECT",
+        "MINVOLSET"
+      ],
+      [
+        "DISCONNECT",
+        "VENTALV"
+      ],
+      [
+        "DISCONNECT",
+        "VENTTUBE"
+      ],
+      [
+        "ERRCAUTER",
+        "HREKG"
+      ],
+      [
+        "ERRCAUTER",
+        "HRSAT"
+      ],
+      [
+        "ERRLOWOUTPUT",
+        "HRBP"
+      ],
+      [
+        "ERRLOWOUTPUT",
+        "HRSAT"
+      ],
+      [
+        "EXPCO2",
+        "INTUBATION"
+      ],
+      [
+        "EXPCO2",
+        "PVSAT"
+      ],
+      [
+        "EXPCO2",
+        "VENTLUNG"
+      ],
+      [
+        "FIO2",
+        "PVSAT"
+      ],
+      [
+        "HR",
+        "CO"
+      ],
+      [
+        "HR",
+        "HRBP"
+      ],
+      [
+        "HR",
+        "HREKG"
+      ],
+      [
+        "HR",
+        "HRSAT"
+      ],
+      [
+        "HRBP",
+        "HREKG"
+      ],
+      [
+        "HRBP",
+        "HRSAT"
+      ],
+      [
+        "HRSAT",
+        "HREKG"
+      ],
+      [
+        "HYPOVOLEMIA",
+        "CO"
+      ],
+      [
+        "HYPOVOLEMIA",
+        "CVP"
+      ],
+      [
+        "HYPOVOLEMIA",
+        "LVEDVOLUME"
+      ],
+      [
+        "HYPOVOLEMIA",
+        "STROKEVOLUME"
+      ],
+      [
+        "INTUBATION",
+        "ARTCO2"
+      ],
+      [
+        "INTUBATION",
+        "PVSAT"
+      ],
+      [
+        "INTUBATION",
+        "SAO2"
+      ],
+      [
+        "INTUBATION",
+        "SHUNT"
+      ],
+      [
+        "INTUBATION",
+        "VENTALV"
+      ],
+      [
+        "INTUBATION",
+        "VENTLUNG"
+      ],
+      [
+        "KINKEDTUBE",
+        "PRESS"
+      ],
+      [
+        "LVEDVOLUME",
+        "CVP"
+      ],
+      [
+        "LVEDVOLUME",
+        "PCWP"
+      ],
+      [
+        "LVFAILURE",
+        "CO"
+      ],
+      [
+        "LVFAILURE",
+        "HISTORY"
+      ],
+      [
+        "LVFAILURE",
+        "LVEDVOLUME"
+      ],
+      [
+        "LVFAILURE",
+        "STROKEVOLUME"
+      ],
+      [
+        "MINVOL",
+        "PRESS"
+      ],
+      [
+        "PULMEMBOLUS",
+        "PAP"
+      ],
+      [
+        "PULMEMBOLUS",
+        "SHUNT"
+      ],
+      [
+        "PVSAT",
+        "ARTCO2"
+      ],
+      [
+        "PVSAT",
+        "MINVOL"
+      ],
+      [
+        "PVSAT",
+        "SAO2"
+      ],
+      [
+        "PVSAT",
+        "VENTTUBE"
+      ],
+      [
+        "SHUNT",
+        "SAO2"
+      ],
+      [
+        "STROKEVOLUME",
+        "CO"
+      ],
+      [
+        "TPR",
+        "ANAPHYLAXIS"
+      ],
+      [
+        "TPR",
+        "BP"
+      ],
+      [
+        "TPR",
+        "CATECHOL"
+      ],
+      [
+        "VENTALV",
+        "ARTCO2"
+      ],
+      [
+        "VENTALV",
+        "CATECHOL"
+      ],
+      [
+        "VENTALV",
+        "MINVOL"
+      ],
+      [
+        "VENTALV",
+        "PVSAT"
+      ],
+      [
+        "VENTALV",
+        "VENTLUNG"
+      ],
+      [
+        "VENTALV",
+        "VENTMACH"
+      ],
+      [
+        "VENTLUNG",
+        "ARTCO2"
+      ],
+      [
+        "VENTLUNG",
+        "MINVOL"
+      ],
+      [
+        "VENTLUNG",
+        "PRESS"
+      ],
+      [
+        "VENTLUNG",
+        "VENTMACH"
+      ],
+      [
+        "VENTLUNG",
+        "VENTTUBE"
+      ],
+      [
+        "VENTMACH",
+        "VENTTUBE"
+      ],
+      [
+        "VENTTUBE",
+        "MINVOLSET"
+      ],
+      [
+        "VENTTUBE",
+        "PRESS"
+      ]
+    ],
+    "Hill-Climbing": [
+      [
+        "ANAPHYLAXIS",
+        "TPR"
+      ],
+      [
+        "ARTCO2",
+        "EXPCO2"
+      ],
+      [
+        "ARTCO2",
+        "PVSAT"
+      ],
+      [
+        "ARTCO2",
+        "TPR"
+      ],
+      [
+        "ARTCO2",
+        "VENTALV"
+      ],
+      [
+        "ARTCO2",
+        "VENTLUNG"
+      ],
+      [
+        "CATECHOL",
+        "ARTCO2"
+      ],
+      [
+        "CATECHOL",
+        "TPR"
+      ],
+      [
+        "CO",
+        "BP"
+      ],
+      [
+        "CO",
+        "HISTORY"
+      ],
+      [
+        "CO",
+        "LVFAILURE"
+      ],
+      [
+        "CO",
+        "STROKEVOLUME"
+      ],
+      [
+        "DISCONNECT",
+        "MINVOLSET"
+      ],
+      [
+        "DISCONNECT",
+        "VENTTUBE"
+      ],
+      [
+        "ERRCAUTER",
+        "HR"
+      ],
+      [
+        "ERRCAUTER",
+        "HRBP"
+      ],
+      [
+        "ERRCAUTER",
+        "HRSAT"
+      ],
+      [
+        "ERRLOWOUTPUT",
+        "CATECHOL"
+      ],
+      [
+        "ERRLOWOUTPUT",
+        "HRBP"
+      ],
+      [
+        "EXPCO2",
+        "VENTALV"
+      ],
+      [
+        "EXPCO2",
+        "VENTLUNG"
+      ],
+      [
+        "FIO2",
+        "PVSAT"
+      ],
+      [
+        "HISTORY",
+        "LVFAILURE"
+      ],
+      [
+        "HR",
+        "CATECHOL"
+      ],
+      [
+        "HR",
+        "CO"
+      ],
+      [
+        "HR",
+        "HRBP"
+      ],
+      [
+        "HR",
+        "STROKEVOLUME"
+      ],
+      [
+        "HRBP",
+        "CATECHOL"
+      ],
+      [
+        "HREKG",
+        "CATECHOL"
+      ],
+      [
+        "HREKG",
+        "HR"
+      ],
+      [
+        "HRSAT",
+        "HR"
+      ],
+      [
+        "HRSAT",
+        "HRBP"
+      ],
+      [
+        "HRSAT",
+        "HREKG"
+      ],
+      [
+        "HYPOVOLEMIA",
+        "CVP"
+      ],
+      [
+        "INTUBATION",
+        "EXPCO2"
+      ],
+      [
+        "INTUBATION",
+        "PVSAT"
+      ],
+      [
+        "INTUBATION",
+        "SAO2"
+      ],
+      [
+        "INTUBATION",
+        "SHUNT"
+      ],
+      [
+        "INTUBATION",
+        "VENTALV"
+      ],
+      [
+        "INTUBATION",
+        "VENTLUNG"
+      ],
+      [
+        "LVEDVOLUME",
+        "CVP"
+      ],
+      [
+        "LVEDVOLUME",
+        "HISTORY"
+      ],
+      [
+        "LVEDVOLUME",
+        "HYPOVOLEMIA"
+      ],
+      [
+        "LVEDVOLUME",
+        "LVFAILURE"
+      ],
+      [
+        "LVFAILURE",
+        "HYPOVOLEMIA"
+      ],
+      [
+        "MINVOL",
+        "DISCONNECT"
+      ],
+      [
+        "MINVOL",
+        "VENTMACH"
+      ],
+      [
+        "PAP",
+        "PULMEMBOLUS"
+      ],
+      [
+        "PCWP",
+        "LVEDVOLUME"
+      ],
+      [
+        "PRESS",
+        "KINKEDTUBE"
+      ],
+      [
+        "PULMEMBOLUS",
+        "SHUNT"
+      ],
+      [
+        "PVSAT",
+        "MINVOL"
+      ],
+      [
+        "PVSAT",
+        "SAO2"
+      ],
+      [
+        "PVSAT",
+        "VENTALV"
+      ],
+      [
+        "PVSAT",
+        "VENTTUBE"
+      ],
+      [
+        "SHUNT",
+        "SAO2"
+      ],
+      [
+        "STROKEVOLUME",
+        "HISTORY"
+      ],
+      [
+        "STROKEVOLUME",
+        "HYPOVOLEMIA"
+      ],
+      [
+        "STROKEVOLUME",
+        "LVFAILURE"
+      ],
+      [
+        "TPR",
+        "BP"
+      ],
+      [
+        "VENTALV",
+        "DISCONNECT"
+      ],
+      [
+        "VENTALV",
+        "MINVOL"
+      ],
+      [
+        "VENTALV",
+        "VENTLUNG"
+      ],
+      [
+        "VENTLUNG",
+        "MINVOL"
+      ],
+      [
+        "VENTLUNG",
+        "PRESS"
+      ],
+      [
+        "VENTLUNG",
+        "VENTMACH"
+      ],
+      [
+        "VENTLUNG",
+        "VENTTUBE"
+      ],
+      [
+        "VENTMACH",
+        "VENTTUBE"
+      ],
+      [
+        "VENTTUBE",
+        "MINVOLSET"
+      ],
+      [
+        "VENTTUBE",
+        "PRESS"
+      ]
+    ],
+    "PC": [
+      [
+        "ANAPHYLAXIS",
+        "TPR"
+      ],
+      [
+        "ARTCO2",
+        "EXPCO2"
+      ],
+      [
+        "ARTCO2",
+        "PVSAT"
+      ],
+      [
+        "ARTCO2",
+        "VENTALV"
+      ],
+      [
+        "BP",
+        "CATECHOL"
+      ],
+      [
+        "CATECHOL",
+        "ARTCO2"
+      ],
+      [
+        "CATECHOL",
+        "HRBP"
+      ],
+      [
+        "CATECHOL",
+        "HREKG"
+      ],
+      [
+        "CATECHOL",
+        "VENTALV"
+      ],
+      [
+        "CO",
+        "BP"
+      ],
+      [
+        "CO",
+        "HYPOVOLEMIA"
+      ],
+      [
+        "CO",
+        "LVFAILURE"
+      ],
+      [
+        "CVP",
+        "LVFAILURE"
+      ],
+      [
+        "DISCONNECT",
+        "VENTTUBE"
+      ],
+      [
+        "ERRCAUTER",
+        "HREKG"
+      ],
+      [
+        "ERRCAUTER",
+        "HRSAT"
+      ],
+      [
+        "ERRLOWOUTPUT",
+        "HRBP"
+      ],
+      [
+        "EXPCO2",
+        "INTUBATION"
+      ],
+      [
+        "EXPCO2",
+        "VENTLUNG"
+      ],
+      [
+        "HR",
+        "CATECHOL"
+      ],
+      [
+        "HR",
+        "CO"
+      ],
+      [
+        "HR",
+        "HRBP"
+      ],
+      [
+        "HR",
+        "HREKG"
+      ],
+      [
+        "HR",
+        "HRSAT"
+      ],
+      [
+        "HRBP",
+        "HREKG"
+      ],
+      [
+        "HRBP",
+        "HRSAT"
+      ],
+      [
+        "HREKG",
+        "HRSAT"
+      ],
+      [
+        "HYPOVOLEMIA",
+        "CVP"
+      ],
+      [
+        "HYPOVOLEMIA",
+        "LVEDVOLUME"
+      ],
+      [
+        "INTUBATION",
+        "SHUNT"
+      ],
+      [
+        "INTUBATION",
+        "VENTALV"
+      ],
+      [
+        "KINKEDTUBE",
+        "PRESS"
+      ],
+      [
+        "LVEDVOLUME",
+        "CVP"
+      ],
+      [
+        "LVEDVOLUME",
+        "LVFAILURE"
+      ],
+      [
+        "LVEDVOLUME",
+        "PCWP"
+      ],
+      [
+        "LVFAILURE",
+        "HISTORY"
+      ],
+      [
+        "MINVOL",
+        "DISCONNECT"
+      ],
+      [
+        "MINVOL",
+        "VENTALV"
+      ],
+      [
+        "MINVOL",
+        "VENTLUNG"
+      ],
+      [
+        "MINVOLSET",
+        "VENTTUBE"
+      ],
+      [
+        "PRESS",
+        "VENTLUNG"
+      ],
+      [
+        "PULMEMBOLUS",
+        "PAP"
+      ],
+      [
+        "PULMEMBOLUS",
+        "SHUNT"
+      ],
+      [
+        "PVSAT",
+        "MINVOL"
+      ],
+      [
+        "PVSAT",
+        "SAO2"
+      ],
+      [
+        "PVSAT",
+        "VENTALV"
+      ],
+      [
+        "SAO2",
+        "SHUNT"
+      ],
+      [
+        "STROKEVOLUME",
+        "CO"
+      ],
+      [
+        "STROKEVOLUME",
+        "HYPOVOLEMIA"
+      ],
+      [
+        "STROKEVOLUME",
+        "LVFAILURE"
+      ],
+      [
+        "TPR",
+        "BP"
+      ],
+      [
+        "TPR",
+        "CATECHOL"
+      ],
+      [
+        "VENTALV",
+        "VENTLUNG"
+      ],
+      [
+        "VENTMACH",
+        "MINVOLSET"
+      ],
+      [
+        "VENTMACH",
+        "VENTTUBE"
+      ],
+      [
+        "VENTTUBE",
+        "PRESS"
+      ]
+    ],
+    "Búsqueda aleatoria": [
+      [
+        "CATECHOL",
+        "ERRLOWOUTPUT"
+      ],
+      [
+        "CATECHOL",
+        "HR"
+      ],
+      [
+        "CATECHOL",
+        "TPR"
+      ],
+      [
+        "CO",
+        "BP"
+      ],
+      [
+        "CO",
+        "STROKEVOLUME"
+      ],
+      [
+        "CVP",
+        "HISTORY"
+      ],
+      [
+        "CVP",
+        "HYPOVOLEMIA"
+      ],
+      [
+        "CVP",
+        "LVEDVOLUME"
+      ],
+      [
+        "CVP",
+        "LVFAILURE"
+      ],
+      [
+        "DISCONNECT",
+        "MINVOLSET"
+      ],
+      [
+        "DISCONNECT",
+        "VENTTUBE"
+      ],
+      [
+        "EXPCO2",
+        "VENTALV"
+      ],
+      [
+        "HISTORY",
+        "LVFAILURE"
+      ],
+      [
+        "HR",
+        "CO"
+      ],
+      [
+        "HR",
+        "ERRCAUTER"
+      ],
+      [
+        "HR",
+        "ERRLOWOUTPUT"
+      ],
+      [
+        "HR",
+        "HRSAT"
+      ],
+      [
+        "HR",
+        "STROKEVOLUME"
+      ],
+      [
+        "HRBP",
+        "CATECHOL"
+      ],
+      [
+        "HRBP",
+        "ERRCAUTER"
+      ],
+      [
+        "HRBP",
+        "ERRLOWOUTPUT"
+      ],
+      [
+        "HRBP",
+        "HR"
+      ],
+      [
+        "HRBP",
+        "HREKG"
+      ],
+      [
+        "HRBP",
+        "HRSAT"
+      ],
+      [
+        "HRBP",
+        "MINVOL"
+      ],
+      [
+        "HREKG",
+        "CATECHOL"
+      ],
+      [
+        "HREKG",
+        "ERRCAUTER"
+      ],
+      [
+        "HREKG",
+        "HR"
+      ],
+      [
+        "HREKG",
+        "HRSAT"
+      ],
+      [
+        "HRSAT",
+        "ERRCAUTER"
+      ],
+      [
+        "HRSAT",
+        "ERRLOWOUTPUT"
+      ],
+      [
+        "HYPOVOLEMIA",
+        "CO"
+      ],
+      [
+        "HYPOVOLEMIA",
+        "LVEDVOLUME"
+      ],
+      [
+        "HYPOVOLEMIA",
+        "STROKEVOLUME"
+      ],
+      [
+        "INTUBATION",
+        "ARTCO2"
+      ],
+      [
+        "INTUBATION",
+        "EXPCO2"
+      ],
+      [
+        "INTUBATION",
+        "PULMEMBOLUS"
+      ],
+      [
+        "INTUBATION",
+        "PVSAT"
+      ],
+      [
+        "INTUBATION",
+        "SAO2"
+      ],
+      [
+        "INTUBATION",
+        "SHUNT"
+      ],
+      [
+        "INTUBATION",
+        "VENTALV"
+      ],
+      [
+        "LVEDVOLUME",
+        "PCWP"
+      ],
+      [
+        "LVFAILURE",
+        "CO"
+      ],
+      [
+        "LVFAILURE",
+        "HYPOVOLEMIA"
+      ],
+      [
+        "LVFAILURE",
+        "LVEDVOLUME"
+      ],
+      [
+        "LVFAILURE",
+        "STROKEVOLUME"
+      ],
+      [
+        "MINVOL",
+        "DISCONNECT"
+      ],
+      [
+        "MINVOL",
+        "EXPCO2"
+      ],
+      [
+        "MINVOL",
+        "PVSAT"
+      ],
+      [
+        "MINVOL",
+        "VENTALV"
+      ],
+      [
+        "MINVOL",
+        "VENTLUNG"
+      ],
+      [
+        "MINVOL",
+        "VENTMACH"
+      ],
+      [
+        "MINVOL",
+        "VENTTUBE"
+      ],
+      [
+        "PAP",
+        "PULMEMBOLUS"
+      ],
+      [
+        "PAP",
+        "SHUNT"
+      ],
+      [
+        "PRESS",
+        "KINKEDTUBE"
+      ],
+      [
+        "PVSAT",
+        "ARTCO2"
+      ],
+      [
+        "PVSAT",
+        "SAO2"
+      ],
+      [
+        "SHUNT",
+        "PULMEMBOLUS"
+      ],
+      [
+        "SHUNT",
+        "SAO2"
+      ],
+      [
+        "TPR",
+        "ANAPHYLAXIS"
+      ],
+      [
+        "TPR",
+        "BP"
+      ],
+      [
+        "VENTALV",
+        "ARTCO2"
+      ],
+      [
+        "VENTALV",
+        "CATECHOL"
+      ],
+      [
+        "VENTALV",
+        "PVSAT"
+      ],
+      [
+        "VENTALV",
+        "TPR"
+      ],
+      [
+        "VENTLUNG",
+        "ARTCO2"
+      ],
+      [
+        "VENTLUNG",
+        "EXPCO2"
+      ],
+      [
+        "VENTLUNG",
+        "INTUBATION"
+      ],
+      [
+        "VENTLUNG",
+        "PRESS"
+      ],
+      [
+        "VENTLUNG",
+        "PVSAT"
+      ],
+      [
+        "VENTLUNG",
+        "VENTALV"
+      ],
+      [
+        "VENTLUNG",
+        "VENTTUBE"
+      ],
+      [
+        "VENTMACH",
+        "VENTLUNG"
+      ],
+      [
+        "VENTMACH",
+        "VENTTUBE"
+      ],
+      [
+        "VENTTUBE",
+        "MINVOLSET"
+      ],
+      [
+        "VENTTUBE",
+        "PRESS"
+      ]
+    ]
+  },
+  "_dag_verdadero": [
+    [
+      "ANAPHYLAXIS",
+      "TPR"
+    ],
+    [
+      "ARTCO2",
+      "CATECHOL"
+    ],
+    [
+      "ARTCO2",
+      "EXPCO2"
+    ],
+    [
+      "CATECHOL",
+      "HR"
+    ],
+    [
+      "CO",
+      "BP"
+    ],
+    [
+      "DISCONNECT",
+      "VENTTUBE"
+    ],
+    [
+      "ERRCAUTER",
+      "HREKG"
+    ],
+    [
+      "ERRCAUTER",
+      "HRSAT"
+    ],
+    [
+      "ERRLOWOUTPUT",
+      "HRBP"
+    ],
+    [
+      "FIO2",
+      "PVSAT"
+    ],
+    [
+      "HR",
+      "CO"
+    ],
+    [
+      "HR",
+      "HRBP"
+    ],
+    [
+      "HR",
+      "HREKG"
+    ],
+    [
+      "HR",
+      "HRSAT"
+    ],
+    [
+      "HYPOVOLEMIA",
+      "LVEDVOLUME"
+    ],
+    [
+      "HYPOVOLEMIA",
+      "STROKEVOLUME"
+    ],
+    [
+      "INSUFFANESTH",
+      "CATECHOL"
+    ],
+    [
+      "INTUBATION",
+      "MINVOL"
+    ],
+    [
+      "INTUBATION",
+      "PRESS"
+    ],
+    [
+      "INTUBATION",
+      "SHUNT"
+    ],
+    [
+      "INTUBATION",
+      "VENTALV"
+    ],
+    [
+      "INTUBATION",
+      "VENTLUNG"
+    ],
+    [
+      "KINKEDTUBE",
+      "PRESS"
+    ],
+    [
+      "KINKEDTUBE",
+      "VENTLUNG"
+    ],
+    [
+      "LVEDVOLUME",
+      "CVP"
+    ],
+    [
+      "LVEDVOLUME",
+      "PCWP"
+    ],
+    [
+      "LVFAILURE",
+      "HISTORY"
+    ],
+    [
+      "LVFAILURE",
+      "LVEDVOLUME"
+    ],
+    [
+      "LVFAILURE",
+      "STROKEVOLUME"
+    ],
+    [
+      "MINVOLSET",
+      "VENTMACH"
+    ],
+    [
+      "PULMEMBOLUS",
+      "PAP"
+    ],
+    [
+      "PULMEMBOLUS",
+      "SHUNT"
+    ],
+    [
+      "PVSAT",
+      "SAO2"
+    ],
+    [
+      "SAO2",
+      "CATECHOL"
+    ],
+    [
+      "SHUNT",
+      "SAO2"
+    ],
+    [
+      "STROKEVOLUME",
+      "CO"
+    ],
+    [
+      "TPR",
+      "BP"
+    ],
+    [
+      "TPR",
+      "CATECHOL"
+    ],
+    [
+      "VENTALV",
+      "ARTCO2"
+    ],
+    [
+      "VENTALV",
+      "PVSAT"
+    ],
+    [
+      "VENTLUNG",
+      "EXPCO2"
+    ],
+    [
+      "VENTLUNG",
+      "MINVOL"
+    ],
+    [
+      "VENTLUNG",
+      "VENTALV"
+    ],
+    [
+      "VENTMACH",
+      "VENTTUBE"
+    ],
+    [
+      "VENTTUBE",
+      "PRESS"
+    ],
+    [
+      "VENTTUBE",
+      "VENTLUNG"
+    ]
+  ]
+}

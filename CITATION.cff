@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Si utiliza este software, por favor cítelo como se indica a continuación."
+title: "causal-ga-dml: descubrimiento causal automatizado con algoritmos genéticos y Double Machine Learning"
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/diego-555-dmg/causal-ga-dml"
+authors:
+  - family-names: "Córdova Ayala"
+    given-names: "Diego Alonso"
+    email: diego.cordova.a@uni.pe
+    orcid: "https://orcid.org/0009-0003-6605-6330"
+    affiliation: "Universidad Nacional de Ingeniería, Lima, Perú"
+keywords:
+  - descubrimiento causal
+  - algoritmos genéticos
+  - Double Machine Learning
+  - redes bayesianas
+  - modelado causal estructural
+abstract: >-
+  Código y resultados del artículo «Especificación automatizada en
+  descubrimiento causal: Desde un enfoque genético».
+  Algoritmo genético basado en ordenamientos para descubrir la estructura
+  causal (DAG) y Double Machine Learning para estimar el efecto, evaluados
+  sobre la red bayesiana de referencia ALARM.

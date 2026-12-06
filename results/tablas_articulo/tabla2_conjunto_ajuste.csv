@@ -1,0 +1,6 @@
+Método,Cobertura de confusores,Contaminación por descendientes,|Sesgo| vs. oráculo
+Algoritmo genético,"1,000","0,0 %","0,0039"
+Hill-Climbing (BIC),"0,683","16,7 %","0,0203"
+PC (Fisher-z),"1,000","20,0 %","0,0000"
+Búsqueda aleatoria,"0,767","6,7 %","0,0122"
+Sin ajuste,,,"0,0814"

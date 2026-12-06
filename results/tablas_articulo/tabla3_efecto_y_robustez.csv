@@ -1,0 +1,12 @@
+Estimación o prueba,ATE
+"Valor exacto en la red, sin ajuste","0,433"
+"Valor exacto en la red, ajustado","0,507"
+Sin ajuste alguno,"0,435 ± 0,014"
+Ajuste con el DAG verdadero (oráculo),"0,517 ± 0,031"
+Ajuste con el DAG de: Algoritmo genético,"0,517 ± 0,032"
+Ajuste con el DAG de: Hill-Climbing (BIC),"0,508 ± 0,033"
+Ajuste con el DAG de: PC (Fisher-z),"0,517 ± 0,031"
+Ajuste con el DAG de: Búsqueda aleatoria,"0,514 ± 0,028"
+Refutador: causa común aleatoria,"0,510 ± 0,030"
+Refutador: tratamiento placebo,"0,003 ± 0,013"
+Refutador: submuestra al 80 %,"0,518 ± 0,039"
